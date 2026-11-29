@@ -6,13 +6,13 @@
 class HerdrWebui < Formula
   desc "Web UI and terminal multiplexer for herdr workspaces"
   homepage "https://github.com/alecuba16/herdr-webui"
-  version "0.7.59"
+  version "0.7.60"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.59/herdr-webui-macos-aarch64.tar.gz"
-      sha256 "467bbf46872f2bba36db7500b5721c8e85bd84d2bfa938223a9c0b8034fdb5b1"
+      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.60/herdr-webui-macos-aarch64.tar.gz"
+      sha256 "eb8dcca328d3dc8fd551b9e6122ae1afa4cb353c8c057a2b9347423082e184f8"
 
       # The tarball wraps both binaries in one top-level directory named
       # after the platform. Homebrew chdirs into a lone top-level directory
@@ -23,8 +23,8 @@ class HerdrWebui < Formula
       end
     end
     on_intel do
-      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.59/herdr-webui-macos-x86_64.tar.gz"
-      sha256 "bd894057dcce4305e3c9e345812c22ec857063c2e23af07a1c9da40e9bd37a30"
+      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.60/herdr-webui-macos-x86_64.tar.gz"
+      sha256 "7df1dc8a6022d427c3059e2713552878831ce0e4bf2337c4d935e743748820f9"
 
       def install
         bin.install "herdr-webui"
@@ -35,8 +35,8 @@ class HerdrWebui < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.59/herdr-webui-linux-x86_64.tar.gz"
-      sha256 "88d7ffd0c6daec580d316ccb5c317c66a9147482ec3e1df41593b31b9711606f"
+      url "https://github.com/alecuba16/herdr-webui/releases/download/v0.7.60/herdr-webui-linux-x86_64.tar.gz"
+      sha256 "2f1fb2eac137048c93e044a3025c6ca5a819cf6076e1b8101c15d98bd9bdc2ac"
 
       def install
         bin.install "herdr-webui"
