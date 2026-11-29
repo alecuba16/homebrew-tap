@@ -6,13 +6,13 @@
 class RustVmnetProxy < Formula
   desc "Rootless macOS proxy: direct SOCKS5 via bridged socket_vmnet plus supervised SSH tunnels"
   homepage "https://github.com/alecuba16/rust-vmnet-proxy"
-  version "0.2.12"
+  version "0.2.13"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/alecuba16/rust-vmnet-proxy/releases/download/v0.2.12/rust-vmnet-proxy-macos-aarch64.tar.gz"
-      sha256 "e30f375c5ddc99cd08c3c96deedaf25950bfe647da017c976ecb0bf046a36336"
+      url "https://github.com/alecuba16/rust-vmnet-proxy/releases/download/v0.2.13/rust-vmnet-proxy-macos-aarch64.tar.gz"
+      sha256 "1ca7d6f05e40d189dce5e724281c070449d0175d801d13cfb55cb7607eed242b"
 
       # Homebrew chdirs into the lone top-level directory in the tarball
       # before install runs.
@@ -21,8 +21,8 @@ class RustVmnetProxy < Formula
       end
     end
     on_intel do
-      url "https://github.com/alecuba16/rust-vmnet-proxy/releases/download/v0.2.12/rust-vmnet-proxy-macos-x86_64.tar.gz"
-      sha256 "5a7ea46b38adad2311010e1a77ce0d7c3cd228fb6fb26c5a0f4ea363f1b0e25e"
+      url "https://github.com/alecuba16/rust-vmnet-proxy/releases/download/v0.2.13/rust-vmnet-proxy-macos-x86_64.tar.gz"
+      sha256 "24be68e545553be3ad948ffaf4d62a9a8529d58ee3194d5eb4f2e00b6c0f5858"
 
       def install
         bin.install "rust-vmnet-proxy"
